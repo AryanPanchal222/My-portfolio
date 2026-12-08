@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Aryan Panchal — Front-End Developer & Cybersecurity Learner" />
-  <title>Aryan Panchal · Portfolio</title>
+  <meta name="description" content="Aryan Panchal — Python Developer (Django, React.js, Node.js) with a cybersecurity mindset. Ahmedabad, Gujarat." />
+  <meta name="theme-color" content="#080d1a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E" />
+  <title>Aryan Panchal · Python Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -28,6 +30,7 @@
       <nav class="site-nav" aria-label="Primary">
         <a href="#home"     class="nav-link">Home</a>
         <a href="#about"    class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
         <a href="#skills"   class="nav-link">Skills</a>
         <a href="#projects" class="nav-link">Projects</a>
         <a href="#writeups" class="nav-link">Writeups</a>
@@ -52,8 +55,9 @@
           <div class="hero-text">
             <p class="hero-label"><span class="terminal-prompt">$ whoami</span></p>
             <h1>Aryan <span class="accent">Panchal</span></h1>
-            <p class="hero-tagline">Cybersecurity Enthusiast &amp; <span class="accent-sec">Web Developer</span> &amp; <span class="accent-sec">IT Student</span></p>
-            <p class="hero-desc">Building modern web experiences with HTML, CSS &amp; JavaScript — while diving deep into ethical hacking and network security.</p>
+            <p class="hero-tagline"><span id="typed" class="typed">Python Developer</span><span class="caret" aria-hidden="true"></span></p>
+            <p class="hero-desc">I build web applications with Django, React.js &amp; Node.js — currently shipping production software at Uteshiya Medicare, with a security-first mindset from hands-on TryHackMe practice.</p>
+            <div class="hero-chips" aria-hidden="true"><span class="chip">Django</span><span class="chip">React.js</span><span class="chip">Node.js</span><span class="chip">SQLite</span><span class="chip">Security</span></div>
             <div class="hero-actions">
               <a class="btn-primary" href="#projects">View Projects</a>
               <a class="btn-outline" href="#contact">Contact Me</a>
@@ -73,20 +77,43 @@
         <h2>Who I Am</h2>
         <div class="about-grid">
           <div class="about-text">
-            <p>I'm a passionate developer from Gujarat, India — pursuing a Diploma in IT at Government Polytechnic Kheda (2023–2026). I interned at <strong class="accent">Falcon Technocraft, Ahmedabad</strong> where I built responsive UIs with HTML &amp; CSS.</p>
-            <p>Outside of web dev, I'm actively learning <strong class="accent">cybersecurity</strong> — TryHackMe labs, SOC fundamentals, network scanning, and CTF challenges. I speak English, Hindi, and Gujarati.</p>
+            <p>I'm a <strong class="accent">Python Developer</strong> from Ahmedabad, Gujarat. I currently work at <strong class="accent">Uteshiya Medicare Pvt Ltd</strong>, building business websites, a full stack Gym SaaS platform and an automated email system with Django and React.js.</p>
+            <p>I'm finishing my Diploma in IT at Government Polytechnic Kheda (2023–2026). Alongside development, I practise <strong class="accent">cybersecurity</strong> on TryHackMe — web app security, network security and SOC fundamentals — so what I build is reliable and secure. I speak English, Hindi and Gujarati.</p>
           </div>
           <div class="about-stats">
-            <div class="stat-card"><span class="stat-num">3+</span><span class="stat-label">Projects</span></div>
-            <div class="stat-card"><span class="stat-num">1</span><span class="stat-label">Internship</span></div>
-            <div class="stat-card"><span class="stat-num">GTU</span><span class="stat-label">IT Diploma</span></div>
+            <div class="stat-card"><span class="stat-num" data-count="6" data-suffix="+">6+</span><span class="stat-label">Projects</span></div>
+            <div class="stat-card"><span class="stat-num" data-count="3">3</span><span class="stat-label">Roles</span></div>
+            <div class="stat-card"><span class="stat-num">IT</span><span class="stat-label">Diploma 2026</span></div>
           </div>
+        </div>
+      </section>
+
+      <!-- ═══ EXPERIENCE ═══ -->
+      <section class="section" id="experience">
+        <div class="section-label">02 / experience</div>
+        <h2>Experience</h2>
+        <div class="timeline">
+          <article class="tl-item now">
+            <div class="tl-top"><div><h3>Python Developer</h3><span class="tl-org">Uteshiya Medicare Pvt Ltd</span></div><span class="tl-date">Oct 2026 – Present <i class="tl-now">Current</i></span></div>
+            <ul><li>Develop and maintain full stack web applications using Python, Django, React.js and JavaScript.</li><li>Build client websites and internal tools, including a Gym SaaS platform and an automated email system.</li><li>Collaborate with the team on requirements, testing and deployment of production applications.</li></ul>
+          </article>
+          <article class="tl-item">
+            <div class="tl-top"><div><h3>Python Developer Intern</h3><span class="tl-org">Uteshiya Medicare Pvt Ltd</span></div><span class="tl-date">Aug 2026 – Oct 2026</span></div>
+            <ul><li>Contributed to web development projects using Django and React.js.</li><li>Worked on responsive front-end pages and Django backend features for client projects.</li></ul>
+          </article>
+          <article class="tl-item">
+            <div class="tl-top"><div><h3>Web Developer Intern</h3><span class="tl-org">Falcon Technocraft, Ahmedabad</span></div><span class="tl-date">Internship</span></div>
+            <ul><li>Assisted in responsive website development and UI implementation with HTML and CSS.</li></ul>
+          </article>
+          <article class="tl-item">
+            <div class="tl-top"><div><h3>Diploma in Information Technology</h3><span class="tl-org">Government Polytechnic Kheda (Raska), Gujarat</span></div><span class="tl-date">2023 – 2026</span></div>
+          </article>
         </div>
       </section>
 
       <!-- ═══ SKILLS ═══ -->
       <section class="section skills" id="skills">
-        <div class="section-label">02 / skills</div>
+        <div class="section-label">03 / skills</div>
         <h2>Tech Stack</h2>
         <div class="skills-columns">
           <div class="skill-group">
@@ -100,7 +127,8 @@
               <span class="skill-tag level-pro">JavaScript</span>
               <span class="skill-tag level-mid">Responsive Design</span>
               <span class="skill-tag level-mid">Git &amp; GitHub</span>
-              <span class="skill-tag level-learning">React</span>
+              <span class="skill-tag level-mid">Linux</span>
+              <span class="skill-tag level-pro">React.js</span>
             </div>
           </div>
           <div class="skill-group">
@@ -109,12 +137,13 @@
               Backend &amp; Data
             </h3>
             <div class="skill-tags">
-              <span class="skill-tag level-mid">Python</span>
+              <span class="skill-tag level-pro">Python</span>
+              <span class="skill-tag level-pro">Django</span>
               <span class="skill-tag level-mid">Node.js</span>
               <span class="skill-tag level-mid">Express.js</span>
               <span class="skill-tag level-mid">SQLite</span>
-              <span class="skill-tag level-mid">SQL Databases</span>
-              <span class="skill-tag level-learning">REST APIs</span>
+              <span class="skill-tag level-mid">SQL</span>
+              <span class="skill-tag level-mid">REST APIs</span>
             </div>
           </div>
           <div class="skill-group">
@@ -143,51 +172,54 @@
         </div>
       </section>
 
-      <!-- ═══ CURRENTLY LEARNING 
-
       <!-- ═══ PROJECTS ═══ -->
       <section class="section projects" id="projects">
         <div class="section-label">04 / projects</div>
         <h2>Projects</h2>
         <div class="cards">
           <article class="card">
-            <div class="card-header">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-              <span class="card-type">Web</span>
-            </div>
-            <h3>Portfolio Website</h3>
-            <p>Modern single-page portfolio with light/dark themes, responsive design, scroll animations, and mobile navigation.</p>
-            <div class="card-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
-            <a class="card-link" href="https://github.com/AryanPanchal222" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
+            <div class="card-header"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><span class="card-type">Full Stack</span></div>
+            <h3>Gym SaaS Platform</h3>
+            <p>Multi-user SaaS application for gym management, built end to end with a Python/Django backend and React.js frontend.</p>
+            <div class="card-tags"><span>Django</span><span>React.js</span><span>Python</span><span>SaaS</span></div>
+            <span class="card-note"><i class="wip-dot"></i>Personal project</span>
           </article>
           <article class="card">
-            <div class="card-header">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-              <span class="card-type">Full Stack</span>
-            </div>
-            <h3>Notes Website</h3>
-            <p>Web app for GTU students to store, share, and download notes &amp; solutions. Personal notes management with download support.</p>
-            <div class="card-tags"><span>Web App</span><span>GTU</span><span>Notes</span></div>
-            <a class="card-link" href="https://mynotes-lxsb.onrender.com/" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
-              Live Demo
-            </a>
+            <div class="card-header"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg><span class="card-type">Automation</span></div>
+            <h3>Auto-Mail System</h3>
+            <p>Automated email sending application packaged as a web APK for mobile use.</p>
+            <div class="card-tags"><span>Python</span><span>Automation</span><span>Web APK</span></div>
+            <span class="card-note"><i class="wip-dot"></i>Built at Uteshiya Medicare</span>
+          </article>
+          <article class="card">
+            <div class="card-header"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><span class="card-type">Client Website</span></div>
+            <h3>Akiva Solution</h3>
+            <p>Designed and developed a responsive business website for the client.</p>
+            <div class="card-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span></div>
+            <span class="card-note"><i class="wip-dot"></i>Client project</span>
+            <a class="card-link" href="https://www.akivasolutions.org/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>Live Demo</a>
+          </article>
+          <article class="card">
+            <div class="card-header"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><span class="card-type">Client Website</span></div>
+            <h3>Kinetiq Grow</h3>
+            <p>Designed and developed a responsive business website for the client.</p>
+            <div class="card-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span></div>
+            <span class="card-note"><i class="wip-dot"></i>Client project</span>
+            <a class="card-link" href="https://www.kinetiqgrowthads.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>Live Demo</a>
           </article>
           <article class="card card--coming">
-            <div class="card-header">
-              <svg class="card-icon card-icon--sec" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              <span class="card-type card-type--sec">Full Stack · Security</span>
-            </div>
+            <div class="card-header"><svg class="card-icon card-icon--sec" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span class="card-type card-type--sec">Full Stack · Security</span></div>
             <h3>SurakshaSetu</h3>
-            <p>Senior citizen safety platform with SOS alerts, AI-powered scam detection, fraud reporting, medicine reminders, location tracking, and multilingual support.</p>
+            <p>Senior citizen safety platform with SOS alerts, scam checker, fraud reporting, medicine reminders, daily check-ins and multilingual support.</p>
             <div class="card-tags"><span>Node.js</span><span>Express.js</span><span>SQLite</span><span>Security</span></div>
-            <a class="card-link" href="https://github.com/AryanPanchal222/SurakshaSetu" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
+            <a class="card-link" href="https://github.com/AryanPanchal222/SurakshaSetu" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
+          </article>
+          <article class="card">
+            <div class="card-header"><svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg><span class="card-type">Full Stack</span></div>
+            <h3>Notes Website</h3>
+            <p>Web app for GTU students to store, share and download notes &amp; solutions, with personal notes management.</p>
+            <div class="card-tags"><span>Web App</span><span>GTU</span><span>Notes</span></div>
+            <a class="card-link" href="https://mynotes-lxsb.onrender.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>Live Demo</a>
           </article>
         </div>
       </section>
@@ -275,7 +307,7 @@
       <section class="section contact" id="contact">
         <div class="section-label">06 / contact</div>
         <h2>Get In Touch</h2>
-        <p class="contact-sub">Open to freelance projects, collaborations, or just a good conversation about tech and security.</p>
+        <p class="contact-sub">Open to full stack roles, freelance projects and collaborations — let's build something great.</p>
         <div class="contact-links">
           <a class="contact-card" href="mailto:panchalaryan303@gmail.com">
             <div class="contact-icon">

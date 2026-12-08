@@ -23,7 +23,7 @@ function revealOnScroll() {
   const obs = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
   }, { threshold: 0.1 });
-  document.querySelectorAll('.section, .card').forEach(el => obs.observe(el));
+  document.querySelectorAll('.section, .card, .tl-item').forEach(el => obs.observe(el));
 }
 
 // ── SMOOTH LINKS ───────────────────────────
@@ -240,6 +240,72 @@ function animateProgressBars() {
   bars.forEach(b => obs.observe(b));
 }
 
+// ── v2 ENHANCEMENTS ───────────────────────
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function scrollProgress() {
+  const bar = document.createElement('div');
+  bar.className = 'progress';
+  document.body.prepend(bar);
+  const upd = () => {
+    const h = document.documentElement;
+    bar.style.width = (h.scrollTop / ((h.scrollHeight - h.clientHeight) || 1) * 100) + '%';
+  };
+  addEventListener('scroll', upd, { passive: true });
+  upd();
+}
+
+function typedRoles() {
+  const el = document.getElementById('typed');
+  if (!el || reduce) return;
+  const roles = ['Python Developer', 'Django & React.js Developer', 'Cybersecurity Enthusiast'];
+  let r = 0, i = 0, del = false;
+  (function tick() {
+    const w = roles[r];
+    el.textContent = w.slice(0, i);
+    if (!del && i === w.length) { del = true; return setTimeout(tick, 1600); }
+    if (del && i === 0) { del = false; r = (r + 1) % roles.length; }
+    i += del ? -1 : 1;
+    setTimeout(tick, del ? 35 : 70);
+  })();
+}
+
+function countUp() {
+  const obs = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    obs.unobserve(e.target);
+    const el = e.target, end = +el.dataset.count, suf = el.dataset.suffix || '';
+    if (reduce) { el.textContent = end + suf; return; }
+    const t0 = performance.now();
+    (function f(t) {
+      const p = Math.min((t - t0) / 1200, 1);
+      el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suf;
+      if (p < 1) requestAnimationFrame(f);
+    })(t0);
+  }), { threshold: 0.6 });
+  document.querySelectorAll('[data-count]').forEach(el => obs.observe(el));
+}
+
+function pointerFx() {
+  if (reduce || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  const g = document.createElement('div');
+  g.className = 'cursor-glow';
+  document.body.prepend(g);
+  addEventListener('pointermove', e => {
+    g.style.opacity = 1;
+    g.style.left = e.clientX + 'px';
+    g.style.top = e.clientY + 'px';
+  }, { passive: true });
+  document.querySelectorAll('.card').forEach(c => {
+    c.addEventListener('pointermove', e => {
+      const r = c.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      c.style.transform = `perspective(700px) rotateX(${-y * 6}deg) rotateY(${x * 6}deg) translateY(-4px)`;
+    });
+    c.addEventListener('pointerleave', () => { c.style.transform = ''; });
+  });
+}
+
 // ── INIT ───────────────────────────────────
 document.addEventListener('DOMContentLoaded', () => {
   applyInitialTheme();
@@ -250,4 +316,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initWriteupFilter();
   initWriteupModal();
   animateProgressBars();
+  scrollProgress();
+  typedRoles();
+  countUp();
+  pointerFx();
 });
